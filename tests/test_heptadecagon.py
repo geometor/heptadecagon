@@ -17,9 +17,11 @@ from geometor.heptadecagon import (
     R1,
     R2,
     R3,
+    R4,
     SQRT17,
     CatalogEntrySpec,
     __version__,
+    analyze_projected_chords,
     assert_no_floats,
     canonicalize_17,
     construct_carlyle_heptadecagon,
@@ -160,3 +162,16 @@ def test_carlyle_and_mascheroni_constructions(tmp_path: Path) -> None:
         rel = load_model(str(jpath))
         assert len(rel) == len(mdl)
         assert len(rel.lines) == len(mdl.lines)
+
+
+def test_projected_chords_golden_scan() -> None:
+    """Verify all 136 projected chord lines, 100 pts/line, 0 exact phi, and K_8 near-phi."""
+    _, _, verts = construct_carlyle_heptadecagon(quiet=True, add_sides=False)
+    analysis = analyze_projected_chords(verts)
+    assert analysis.num_lines == 136
+    assert analysis.points_per_line == 100
+    assert analysis.exact_phi_count == 0
+    expected_int = (11 - SQRT17 - 2 * A_MINUS + A_PLUS + 2 * R3 + 4 * R4) / 8
+    assert analysis.best_interior.ratio_exact == expected_int
+    assert analysis.best_exterior.error_float < 2e-5
+

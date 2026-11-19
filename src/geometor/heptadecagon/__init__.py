@@ -18,6 +18,7 @@ from .algebra import (
 from .app import main, run
 from .carlyle import construct_carlyle_heptadecagon
 from .catalog import CatalogEntrySpec, assert_no_floats, load_catalog_manifest
+from .chords import analyze_projected_chords, render_chords_svg
 from .mascheroni import construct_mascheroni_heptadecagon
 from .report import QUAD_RESIDUES_17, run_report
 from .richmond import construct_richmond_heptadecagon
@@ -37,6 +38,7 @@ __all__ = [
     "SQRT17",
     "CatalogEntrySpec",
     "__version__",
+    "analyze_projected_chords",
     "assert_no_floats",
     "canonicalize_17",
     "construct_carlyle_heptadecagon",
@@ -45,6 +47,7 @@ __all__ = [
     "decompose_k8",
     "load_catalog_manifest",
     "main",
+    "render_chords_svg",
     "run",
     "run_report",
 ]
