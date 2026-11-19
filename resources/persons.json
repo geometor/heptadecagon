@@ -1,0 +1,10 @@
+{
+  "persons": [
+    {
+      "id": "primary-author",
+      "name": "phiarchitect",
+      "role": "Primary Author",
+      "work": "The Regular Heptadecagon (17-gon)"
+    }
+  ]
+}
