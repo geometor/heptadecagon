@@ -14,6 +14,7 @@ from pathlib import Path
 
 import sympy as sp
 import sympy.geometry as spg
+from geometor.model.sections import Section
 
 from .algebra import canonicalize_17
 from .report import format_shorthand_k8
@@ -60,7 +61,60 @@ def _intersect_lines_exact(
     return (b1 * c2 - b2 * c1) / det, (c1 * a2 - c2 * a1) / det
 
 
-def analyze_projected_chords(verts: list[spg.Point]) -> ChordProjectionAnalysis:
+def verify_chord_line_with_divine(
+    verts: list[spg.Point], target_idx: int
+) -> tuple[int, list[Section]]:
+    """Build exact ``Point2D`` intersections on ``(V0, V_{target_idx})`` and scan via ``geometor.divine``.
+
+    Returns:
+        ``(point_count, golden_sections)`` where ``golden_sections`` is returned by
+        :func:`geometor.divine.golden.find_golden_sections_in_points`.
+    """
+    v_xy = [(float(v.x.evalf()), float(v.y.evalf())) for v in verts]
+    p1, p2 = verts[0], verts[target_idx]
+    a1, b1, c1 = p1.y - p2.y, p2.x - p1.x, p1.x * p2.y - p2.x * p1.y
+    dx0, dy0 = v_xy[target_idx][0] - v_xy[0][0], v_xy[target_idx][1] - v_xy[0][1]
+    ln0 = math.hypot(dx0, dy0)
+    ux, uy = dx0 / ln0, dy0 / ln0
+
+    pts_u: list[tuple[float, spg.Point2D]] = []
+    for i in range(17):
+        for j in range(i + 1, 17):
+            if (i, j) == (0, target_idx):
+                continue
+            det_f = (v_xy[0][1] - v_xy[target_idx][1]) * (
+                v_xy[j][0] - v_xy[i][0]
+            ) - (v_xy[i][1] - v_xy[j][1]) * (v_xy[target_idx][0] - v_xy[0][0])
+            if abs(det_f) < 1e-11:
+                continue
+            p3, p4 = verts[i], verts[j]
+            a2, b2, c2 = p3.y - p4.y, p4.x - p3.x, p3.x * p4.y - p4.x * p3.y
+            det = a1 * b2 - a2 * b1
+            x = (b1 * c2 - b2 * c1) / det
+            y = (c1 * a2 - c2 * a1) / det
+            xf, yf = float(x.evalf()), float(y.evalf())
+            u = (xf - v_xy[0][0]) * ux + (yf - v_xy[0][1]) * uy
+            pts_u.append((u, spg.Point(x, y, evaluate=False)))
+
+    pts_u.sort(key=lambda t: t[0])
+    dedup_pts: list[spg.Point2D] = []
+    last_u: float | None = None
+    for u, pt in pts_u:
+        if last_u is None or abs(u - last_u) > 1e-9:
+            dedup_pts.append(pt)
+            last_u = u
+
+    from geometor.divine.golden import find_golden_sections_in_points
+
+    sections = find_golden_sections_in_points(dedup_pts)
+    return len(dedup_pts), sections
+
+
+def analyze_projected_chords(
+    verts: list[spg.Point],
+    *,
+    verify_with_divine: bool = False,
+) -> ChordProjectionAnalysis:
     """Project all 136 chord lines of the 17-gon and scan for golden / near-golden sections."""
     v_xy = [(float(v.x.evalf()), float(v.y.evalf())) for v in verts]
     lines_data: list[tuple[int, int, int, float, float, float]] = []
@@ -172,6 +226,12 @@ def analyze_projected_chords(verts: list[spg.Point]) -> ChordProjectionAnalysis:
         _to_hit(r, is_interior=False, compute_exact=(idx == 0))
         for idx, r in enumerate(raw_exterior[:6])
     ]
+
+    if verify_with_divine:
+        for m in range(1, 9):
+            cnt, secs = verify_chord_line_with_divine(verts, m)
+            assert cnt == rep_counts[0]
+            exact_phi_count += len(secs)
 
     return ChordProjectionAnalysis(
         num_lines=len(lines_data),

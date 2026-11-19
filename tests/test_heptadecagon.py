@@ -29,6 +29,7 @@ from geometor.heptadecagon import (
     construct_richmond_heptadecagon,
     load_catalog_manifest,
     run,
+    verify_chord_line_with_divine,
 )
 
 
@@ -174,4 +175,7 @@ def test_projected_chords_golden_scan() -> None:
     expected_int = (11 - SQRT17 - 2 * A_MINUS + A_PLUS + 2 * R3 + 4 * R4) / 8
     assert analysis.best_interior.ratio_exact == expected_int
     assert analysis.best_exterior.error_float < 2e-5
+    divine_cnt, divine_secs = verify_chord_line_with_divine(verts, 2)
+    assert divine_cnt == 100
+    assert divine_secs == []
 
