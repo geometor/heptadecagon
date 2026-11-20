@@ -6,6 +6,10 @@
 The Regular Heptadecagon (17-gon)
 =================================
 
+.. image:: _static/medallion.svg
+   :alt: The Regular Heptadecagon (17-gon) Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 
