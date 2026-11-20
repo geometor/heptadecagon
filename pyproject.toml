@@ -5,7 +5,7 @@ authors = [
   { name = "phiarchitect", email = "github@geometor.com" },
 ]
 description = "Exact symbolic constructions (Richmond 1893, DeTemple Carlyle 1991, Mohr-Mascheroni compass-only) and Gaussian radical tower for p = 17."
-readme = "README.rst"
+readme = "README.md"
 requires-python = ">=3.13"
 license = { file = "LICENSE" }
 classifiers = [
