@@ -1,6 +1,12 @@
 GEOMETOR • heptadecagon
 =======================
 
+.. image:: docsrc/_static/logo.png
+   :alt: GEOMETOR • heptadecagon Medallion
+   :target: https://geometor.github.io/heptadecagon/
+   :width: 180px
+   :align: center
+
 **Visit the Online Catalog:** https://geometor.github.io/heptadecagon/
 
 .. image:: docsrc/_static/heptadecagon_richmond.svg
