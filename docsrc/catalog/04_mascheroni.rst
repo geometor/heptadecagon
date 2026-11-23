@@ -20,13 +20,13 @@ strictly via ``model.construct_circle(center_pt, radius_pt)`` starting from :mat
 Two Compass-Only Mechanisms
 ---------------------------
 
-1. **Symmetric Mirror-Circle Carlyle Gadget (:math:`k = 3` scale)**: Without a straightedge,
+1. **Symmetric Mirror-Circle Carlyle Gadget** (:math:`k = 3` scale): Without a straightedge,
    there is no :math:`x`-axis line to intersect. Reflecting a center :math:`H(c, 0)` across
    :math:`y = +2` and :math:`y = -2` to :math:`P_\pm = (c, \pm 4)` and drawing circles
    :math:`(P_+, A_s)` and :math:`(P_-, A)` gives two symmetric circles of squared radius
    :math:`c^2 + 25` intersecting transversely on :math:`y = 0` at
    :math:`(x - c)^2 + 16 = c^2 + 25 \iff x^2 - 2cx - 9 = 0`.
-2. **Circle Inversion in :math:`C_{\sqrt{3}}` (:math:`R^2 = 3`)**: Hexagonal stepping around
+2. **Circle Inversion in** :math:`C_{\sqrt{3}}` (:math:`R^2 = 3`): Hexagonal stepping around
    :math:`C_0` yields :math:`R_{\text{up}} = (0, \sqrt{3})`, establishing the inversion circle
    :math:`C_{\sqrt{3}} = (O, R_{\text{up}})`. Inverting :math:`\hat{Z}_1 = (6\cos\tfrac{2\pi}{17}, 0)`
    in :math:`C_{\sqrt{3}}` yields the secant half-point

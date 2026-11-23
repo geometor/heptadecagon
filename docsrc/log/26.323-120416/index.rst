@@ -25,7 +25,7 @@ Findings
   concur at any interior or exterior point. Every projected chord line intersects :math:`128`
   non-parallel lines, with :math:`30` meeting at its two endpoints, leaving **exactly 100
   distinct intersection points** on every line.
-- **Exact Golden Sections (:math:`\phi = \frac{1+\sqrt{5}}{2}`): ``0``**:
+- **Exact Golden Sections** (:math:`\phi = \frac{1+\sqrt{5}}{2}`): ``0``:
   ``geometor.divine.golden.find_golden_sections_in_points`` returned ``[]`` across all ``100``
   exact ``Point2D`` intersections on representative line ``(V0, V2)``. Algebraically,
   :math:`\mathbb{Q}(\zeta_{17})` is cyclic of degree 16 with unique quadratic subfield
