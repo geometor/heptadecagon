@@ -1,0 +1,107 @@
+src.geometor.heptadecagon.algebra
+=================================
+
+.. py:module:: src.geometor.heptadecagon.algebra
+
+.. autoapi-nested-parse::
+
+   Exact cyclotomic number-field arithmetic and Gaussian radical canonicalization for p = 17.
+
+   Every vertex coordinate (x_k, y_k) = (cos(2*pi*k/17), sin(2*pi*k/17)) and every axial
+   milestone in H. W. Richmond's 1893 construction lives inside the 16-dimensional cyclotomic
+   subfield K_16 = K_8(sin(2*pi/17)) of Q(zeta_17), built as a 4-step quadratic radical tower:
+
+       Q  ⊂  Q(sqrt(17))  ⊂  Q(sqrt(34 - 2*sqrt(17)))  ⊂  K_8 = Q(R_1)  ⊂  K_16
+
+   Auxiliary compass-and-straightedge scaffolding (equilateral bisector poles and Step 4/5
+   intermediate circles) lives in biquadratic extensions K_8[sqrt(3), sqrt(U)] with U in K_8.
+   This module evaluates SymPy expressions in exact polynomial arithmetic over
+   QQ[t] / (M_8(t)) (where t = R_1 satisfies t^8 - 68*t^6 + 1088*t^4 - 5440*t^2 + 4352 = 0)
+   and projects results onto Gauss's 8-element radical basis {1, sqrt(17), A_-, A_+, R_1..R_4}.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.algebra.SQRT17
+   src.geometor.heptadecagon.algebra.A_MINUS
+   src.geometor.heptadecagon.algebra.A_PLUS
+   src.geometor.heptadecagon.algebra.R1
+   src.geometor.heptadecagon.algebra.R2
+   src.geometor.heptadecagon.algebra.R3
+   src.geometor.heptadecagon.algebra.R4
+   src.geometor.heptadecagon.algebra.B8_NAMES
+   src.geometor.heptadecagon.algebra.B8_EXPRS
+   src.geometor.heptadecagon.algebra.M8
+   src.geometor.heptadecagon.algebra.ZERO_P
+   src.geometor.heptadecagon.algebra.ONE_P
+   src.geometor.heptadecagon.algebra.THREE_P
+   src.geometor.heptadecagon.algebra.THIRD_P
+   src.geometor.heptadecagon.algebra.LUVal
+   src.geometor.heptadecagon.algebra.ZERO_LU
+   src.geometor.heptadecagon.algebra.ONE_LU
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.algebra.decompose_k8
+   src.geometor.heptadecagon.algebra.canonicalize_17
+
+
+Module Contents
+---------------
+
+.. py:data:: SQRT17
+
+.. py:data:: A_MINUS
+
+.. py:data:: A_PLUS
+
+.. py:data:: R1
+
+.. py:data:: R2
+
+.. py:data:: R3
+
+.. py:data:: R4
+
+.. py:data:: B8_NAMES
+   :value: ('1', '√17', 'A₋', 'A₊', 'R₁', 'R₂', 'R₃', 'R₄')
+
+
+.. py:data:: B8_EXPRS
+
+.. py:data:: M8
+
+.. py:data:: ZERO_P
+
+.. py:data:: ONE_P
+
+.. py:data:: THREE_P
+
+.. py:data:: THIRD_P
+
+.. py:data:: LUVal
+
+.. py:data:: ZERO_LU
+   :type:  LUVal
+
+.. py:data:: ONE_LU
+   :type:  LUVal
+
+.. py:function:: decompose_k8(expr: sympy.Expr) -> dict[str, sympy.Rational] | None
+
+   Decompose an element of K_8 into rational coefficients over {1, √17, A₋, A₊, R₁..R₄}.
+
+
+.. py:function:: canonicalize_17(expr: sympy.Expr) -> sympy.Expr
+
+   Canonicalize an exact geometric coordinate into Gauss's nested √17 radical tower.
+
+

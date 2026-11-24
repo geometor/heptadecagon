@@ -1,0 +1,46 @@
+src.geometor.heptadecagon.carlyle
+=================================
+
+.. py:module:: src.geometor.heptadecagon.carlyle
+
+.. autoapi-nested-parse::
+
+   Duane W. DeTemple's (1991) Carlyle-circle construction of the regular heptadecagon.
+
+   Reference:
+       Duane W. DeTemple, "Carlyle Circles and the Lemoine Simplicity of Polygon Constructions",
+       The American Mathematical Monthly, Vol. 98, No. 2 (Feb. 1991), pp. 97-108.
+
+   Solves Gauss's 3-step chain of quadratic period equations geometrically via four Carlyle
+   circles (C1, C2, C3, C4), arriving directly at the quadratic-residue vertices V1, V16 and
+   V4, V13 before stepping the side length |V0 V1| around the unit circle.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.carlyle.construct_carlyle_heptadecagon
+
+
+Module Contents
+---------------
+
+.. py:function:: construct_carlyle_heptadecagon(*, quiet: bool = True, add_sides: bool = True) -> tuple[geometor.model.Model, dict[str, sympy.geometry.Point], list[sympy.geometry.Point]]
+
+   Construct the regular heptadecagon via DeTemple's (1991) 4-Carlyle-circle method.
+
+   :param quiet: Suppress verbose Rich step-by-step logging during construction.
+   :param add_sides: Add the 17 boundary segments ``/ V0 V1 /`` ... ``/ V16 V0 /``.
+
+   :returns:
+
+             - ``model`` is the populated :class:`geometor.model.Model`,
+             - ``milestones`` maps DeTemple's Carlyle period points
+               (``O, V0, A, M1, H1, H2, W1, W2, W3, W4, Y3, M4, Z1, Z4``) to exact ``Point2D``s,
+             - ``vertices`` is the ordered list ``[V0, V1, ..., V16]`` of all 17 exact vertices.
+   :rtype: A tuple ``(model, milestones, vertices)`` where
+
+

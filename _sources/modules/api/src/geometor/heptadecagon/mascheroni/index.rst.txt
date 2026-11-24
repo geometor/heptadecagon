@@ -1,0 +1,57 @@
+src.geometor.heptadecagon.mascheroni
+====================================
+
+.. py:module:: src.geometor.heptadecagon.mascheroni
+
+.. autoapi-nested-parse::
+
+   Mohr–Mascheroni compass-only construction of the regular heptadecagon (zero straightedge lines).
+
+   Starting strictly from O(0, 0) and V0(1, 0), every point is constructed exclusively via
+   collapsible Euclidean circles ``model.construct_circle(center_pt, radius_pt)`` with
+   ``len(model.lines) == 0``:
+
+   1. **Napoleon & Orthogonal Seed**: Hexagonal stepping around C0 = (O, V0) yields W(-1, 0) and
+      R_up(0, √3), establishing the inversion circle C_root3 = (O, R_up) of squared radius 3.
+      Napoleon's circles (V0, T2) ∩ (W, T1) give N_up(0, √2), from which (O, N_up) ∩ (V0, O) gives
+      Gaussian integer corners (1, ±1) and unit poles A(0, 1), A_s(0, -1).
+   2. **Integer Mirror Lattice & Seed Inversion**: Compass reflections build integer mirrors at
+      y = ±2, y = ±3, and X_m4(-4, 0), whose inverse in C_root3 is H0(-3/4, 0).
+   3. **Reflected Carlyle Circle Pairs (k = 3 Scale)**: Three applications of a 6-circle symmetric
+      Carlyle reflection gadget solve x^2 - 2*c*x - 9 = 0 on the x-axis, producing 3-scaled Gauss
+      half-8-periods (H1_hat, H2_hat) and 4-periods (W1_hat..W4_hat).
+   4. **Scaled 2-Periods & Inversion Projection**: A 7-circle Mascheroni midpoint locates M4_up,
+      and symmetric circles (M4_up, A_3) ∩ (M4_dn, A_3s) cut the x-axis at Z1_hat = (6*cos(2π/17), 0)
+      and Z4_hat = (6*cos(8π/17), 0). Inverting Z1_hat in C_root3 gives P1 = (1/(2*cos(2π/17)), 0),
+      and (P1, O) ∩ C0 lands directly on V1 and V16 with zero straightedge lines.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.mascheroni.construct_mascheroni_heptadecagon
+
+
+Module Contents
+---------------
+
+.. py:function:: construct_mascheroni_heptadecagon(*, quiet: bool = True, add_sides: bool = False) -> tuple[geometor.model.Model, dict[str, sympy.geometry.Point], list[sympy.geometry.Point]]
+
+   Construct the regular heptadecagon using strictly compass circles (zero lines).
+
+   :param quiet: Suppress verbose Rich step-by-step logging during construction.
+   :param add_sides: Optionally add the 17 polygon boundary segments ``/ V0 V1 /`` ... ``/ V16 V0 /``
+                     after all 17 vertices have been constructed purely by circles. Defaults to ``False`` so
+                     the model contains strictly points and circles.
+
+   :returns:
+
+             - ``model`` is the populated compass-only :class:`geometor.model.Model` (``len(model.lines) == 0``),
+             - ``milestones`` maps key Mascheroni milestones to exact ``Point2D``s,
+             - ``vertices`` is the ordered list ``[V0, V1, ..., V16]`` of all 17 exact vertices.
+   :rtype: A tuple ``(model, milestones, vertices)`` where
+
+

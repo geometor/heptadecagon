@@ -1,0 +1,140 @@
+src.geometor.heptadecagon.chords
+================================
+
+.. py:module:: src.geometor.heptadecagon.chords
+
+.. autoapi-nested-parse::
+
+   Projected sides and chords analysis for the regular heptadecagon (17-gon).
+
+   Projects all 136 lines (17 sides + 119 diagonals) through pairs of exact vertices
+   ``V0``–``V16``, counts distinct intersection points per line, verifies the Galois-theoretic
+   absence of exact golden sections ``phi = (1 + sqrt(5)) / 2``, and computes exact ``K_8``
+   expressions for the closest interior and exterior near-golden sections.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.chords.PHI_FLOAT
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.chords.NearGoldenHit
+   src.geometor.heptadecagon.chords.ChordProjectionAnalysis
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.chords.verify_chord_line_with_divine
+   src.geometor.heptadecagon.chords.analyze_projected_chords
+   src.geometor.heptadecagon.chords.render_chords_svg
+
+
+Module Contents
+---------------
+
+.. py:data:: PHI_FLOAT
+
+.. py:class:: NearGoldenHit
+
+   A collinear triple ``(A, B, C)`` on a projected chord line with ratio close to ``phi``.
+
+
+   .. py:attribute:: span
+      :type:  int
+
+
+   .. py:attribute:: line_target_idx
+      :type:  int
+
+
+   .. py:attribute:: ratio_float
+      :type:  float
+
+
+   .. py:attribute:: error_float
+      :type:  float
+
+
+   .. py:attribute:: ratio_exact
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: ratio_k8
+      :type:  str
+
+
+   .. py:attribute:: interior
+      :type:  bool
+
+
+   .. py:attribute:: pts_xy
+      :type:  tuple[tuple[float, float], tuple[float, float], tuple[float, float]]
+
+
+   .. py:attribute:: crossing_spans
+      :type:  tuple[int, int, int]
+
+
+.. py:class:: ChordProjectionAnalysis
+
+   Summary of all 136 projected chord lines and golden-section scan.
+
+
+   .. py:attribute:: num_lines
+      :type:  int
+
+
+   .. py:attribute:: points_per_line
+      :type:  int
+
+
+   .. py:attribute:: exact_phi_count
+      :type:  int
+
+
+   .. py:attribute:: best_interior
+      :type:  NearGoldenHit
+
+
+   .. py:attribute:: best_exterior
+      :type:  NearGoldenHit
+
+
+   .. py:attribute:: interior_hits
+      :type:  list[NearGoldenHit]
+
+
+   .. py:attribute:: exterior_hits
+      :type:  list[NearGoldenHit]
+
+
+.. py:function:: verify_chord_line_with_divine(verts: list[sympy.geometry.Point], target_idx: int) -> tuple[int, list[geometor.model.sections.Section]]
+
+   Build exact ``Point2D`` intersections on ``(V0, V_{target_idx})`` and scan via ``geometor.divine``.
+
+   :returns: ``(point_count, golden_sections)`` where ``golden_sections`` is returned by
+             :func:`geometor.divine.golden.find_golden_sections_in_points`.
+
+
+.. py:function:: analyze_projected_chords(verts: list[sympy.geometry.Point], *, verify_with_divine: bool = False) -> ChordProjectionAnalysis
+
+   Project all 136 chord lines of the 17-gon and scan for golden / near-golden sections.
+
+
+.. py:function:: render_chords_svg(verts: list[sympy.geometry.Point], analysis: ChordProjectionAnalysis, out_path: pathlib.Path) -> None
+
+   Render all 136 projected chord lines and highlight the closest near-golden sections.
+
+

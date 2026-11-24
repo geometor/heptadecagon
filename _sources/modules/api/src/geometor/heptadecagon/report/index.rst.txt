@@ -1,0 +1,67 @@
+src.geometor.heptadecagon.report
+================================
+
+.. py:module:: src.geometor.heptadecagon.report
+
+.. autoapi-nested-parse::
+
+   Rich symbolic comparison report and SVG generators for all three regular heptadecagon models.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.report.QUAD_RESIDUES_17
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.heptadecagon.report.format_shorthand_k8
+   src.geometor.heptadecagon.report.format_shorthand_sqrt_y
+   src.geometor.heptadecagon.report.render_heptadecagon_svg
+   src.geometor.heptadecagon.report.render_carlyle_svg
+   src.geometor.heptadecagon.report.render_mascheroni_svg
+   src.geometor.heptadecagon.report.run_report
+
+
+Module Contents
+---------------
+
+.. py:data:: QUAD_RESIDUES_17
+
+.. py:function:: format_shorthand_k8(expr: sympy.Expr) -> str
+
+   Format an element of K_8 cleanly in terms of {1, √17, A₋, A₊, R₁..R₄}.
+
+
+.. py:function:: format_shorthand_sqrt_y(expr: sympy.Expr) -> str
+
+   Format ±sqrt(p)/d where p ∈ K_8 using shorthand tower symbols.
+
+
+.. py:function:: render_heptadecagon_svg(model: geometor.model.Model, milestones: dict[str, sympy.geometry.Point], vertices: list[sympy.geometry.Point], out_path: pathlib.Path) -> None
+
+   Render a high-contrast GEOMETOR dark-theme SVG of Richmond's (1893) 17-gon construction.
+
+
+.. py:function:: render_carlyle_svg(model: geometor.model.Model, milestones: dict[str, sympy.geometry.Point], vertices: list[sympy.geometry.Point], out_path: pathlib.Path) -> None
+
+   Render a dark-theme SVG of DeTemple's (1991) 4-Carlyle-circle construction.
+
+
+.. py:function:: render_mascheroni_svg(model: geometor.model.Model, milestones: dict[str, sympy.geometry.Point], vertices: list[sympy.geometry.Point], out_path: pathlib.Path) -> None
+
+   Render a two-viewport pure-circle SVG of the Mohr-Mascheroni compass-only construction.
+
+
+.. py:function:: run_report(save_dir: pathlib.Path | None = None) -> dict[str, geometor.model.Model]
+
+   Build all three symbolic heptadecagon models, verify exact equivalence, print tables, and save SVGs/JSONs.
+
+
