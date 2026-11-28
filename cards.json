@@ -1,0 +1,472 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "heptadecagon",
+    "repo_name": "heptadecagon",
+    "title": "The Regular Heptadecagon (17-gon)",
+    "base_url": "https://geometor.github.io/heptadecagon",
+    "github_url": "https://github.com/geometor/heptadecagon",
+    "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/heptadecagon/about/",
+      "description": "Exact symbolic constructions (Richmond 1893, DeTemple Carlyle 1991, Mohr-Mascheroni compass-only) and Gaussian radical tower for p = 17.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/heptadecagon/bibliography.html",
+      "description": "phiarchitect, The Regular Heptadecagon (17-gon).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-primary-work"
+      ]
+    },
+    "catalog/01_radical_tower": {
+      "id": "catalog/01_radical_tower",
+      "docname": "catalog/01_radical_tower",
+      "type": "catalog",
+      "title": "The √17 Radical Tower & All 17 Vertices",
+      "url": "https://geometor.github.io/heptadecagon/catalog/01_radical_tower.html",
+      "description": "Because 17 = 2^{2^2} + 1 is a Fermat prime, \\varphi(17) = 16 = 2^4, so the cyclotomic field \\mathbb{Q}(\\zeta_{17}) decomposes into a 4-step tower of quadratic extensions:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "The √17 Radical Tower & All 17 Vertices"
+    },
+    "catalog/02_richmond": {
+      "id": "catalog/02_richmond",
+      "docname": "catalog/02_richmond",
+      "type": "catalog",
+      "title": "Method 1: H. W. Richmond (1893) Angle Quartering",
+      "url": "https://geometor.github.io/heptadecagon/catalog/02_richmond.html",
+      "description": "Implemented in geometor.heptadecagon.construct_richmond_heptadecagon() (12 lines, 37 circles, 61 points). By placing B at (0, \\tfrac{1}{4}) so that \\tan\\angle OBV_0 = 4, quartering \\angle OBV_0 folds Gauss’s period algebra into two angle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_richmond.svg",
+      "image_alt": "H. W. Richmond (1893) Regular Heptadecagon Construction"
+    },
+    "catalog/03_carlyle": {
+      "id": "catalog/03_carlyle",
+      "docname": "catalog/03_carlyle",
+      "type": "catalog",
+      "title": "Method 2: Duane W. DeTemple (1991) — Carlyle Circles",
+      "url": "https://geometor.github.io/heptadecagon/catalog/03_carlyle.html",
+      "description": "Implemented in geometor.heptadecagon.construct_carlyle_heptadecagon() (8 lines, 31 circles, 48 points). A Carlyle circle for x^2 - sx + p = 0 is the circle on diameter from (0, 1) to (s, p)—centered at \\left(\\tfrac{s}{2},\\…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_carlyle.svg",
+      "image_alt": "Duane W. DeTemple (1991) 4-Carlyle-Circle Heptadecagon Construction"
+    },
+    "catalog/04_mascheroni": {
+      "id": "catalog/04_mascheroni",
+      "docname": "catalog/04_mascheroni",
+      "type": "catalog",
+      "title": "Method 3: Mohr–Mascheroni Pure Compass (0 Lines)",
+      "url": "https://geometor.github.io/heptadecagon/catalog/04_mascheroni.html",
+      "description": "Implemented in geometor.heptadecagon.construct_mascheroni_heptadecagon() (0 lines, 83 collapsible circles, 73 points). Every single point is constructed strictly via model.construct_circle(center_pt, radius_pt) starting from O(0, 0) and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_mascheroni.svg",
+      "image_alt": "Mohr–Mascheroni Pure-Compass Regular Heptadecagon Construction"
+    },
+    "catalog/05_chord_projections": {
+      "id": "catalog/05_chord_projections",
+      "docname": "catalog/05_chord_projections",
+      "type": "catalog",
+      "title": "Projected Chords & Golden Section Scan",
+      "url": "https://geometor.github.io/heptadecagon/catalog/05_chord_projections.html",
+      "description": "Projecting all \\binom{17}{2} = 136 lines through pairs of vertices (V_i, V_j) (17 boundary sides and 119 diagonals) produces a dense concentric star lattice implemented in geometor.heptadecagon.chords.analyze_projected_chords().",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_chords.svg",
+      "image_alt": "Projected 136 Sides and Chords of the Regular 17-gon"
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "The Regular Heptadecagon (17-gon)",
+      "url": "https://geometor.github.io/heptadecagon/catalog/",
+      "subtitle": "Three Exact Symbolic Constructions & Gauss’s √17 Radical Tower",
+      "description": "Starting solely from the two given points O(0, 0) and V_0(1, 0), this catalog synthesizes three completely distinct exact symbolic constructions in geometor.model:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_richmond.svg",
+      "image_alt": "H. W. Richmond (1893) Regular Heptadecagon Construction",
+      "facets": {
+        "author": "phiarchitect",
+        "year": "2026",
+        "year_sort": 2026,
+        "year_display": "2026"
+      },
+      "labels": [
+        "heptadecagon-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/heptadecagon/changelog.html",
+      "description": "Initialize geometor.heptadecagon (catalog archetype): Exact symbolic constructions (Richmond 1893, DeTemple Carlyle 1991, Mohr-Mascheroni compass-only) and Gaussian radical tower for p = 17..",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://geometor.github.io/heptadecagon/connect.html",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/heptadecagon/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/heptadecagon/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/heptadecagon/glossary.html",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "The Regular Heptadecagon (17-gon)",
+      "url": "https://geometor.github.io/heptadecagon/",
+      "description": "In 1796, nineteen-year-old Carl Friedrich Gauss proved that the regular 17-gon can be built with compass and straightedge—the first new constructible prime-sided polygon discovered since antiquity. Starting solely from O(0, 0) and V_0(1…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "The Regular Heptadecagon (17-gon) Medallion"
+    },
+    "log/26.322-000000/index": {
+      "id": "log/26.322-000000/index",
+      "docname": "log/26.322-000000/index",
+      "type": "log",
+      "title": "Initialize heptadecagon (catalog)",
+      "url": "https://geometor.github.io/heptadecagon/log/26.322-000000/",
+      "description": "Initialized geometor.heptadecagon (catalog archetype) via clerk init: Exact symbolic constructions (Richmond 1893, DeTemple Carlyle 1991, Mohr-Mascheroni compass-only) and Gaussian radical tower for p = 17..",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Initialize heptadecagon (catalog)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.322-000000",
+        "tags": [
+          "init",
+          "catalog"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/26.323-120416/index": {
+      "id": "log/26.323-120416/index",
+      "docname": "log/26.323-120416/index",
+      "type": "log",
+      "title": "Projected 136-Chord Lattice & Golden Section Scan Test",
+      "url": "https://geometor.github.io/heptadecagon/log/26.323-120416/",
+      "description": "Projected all \\binom{17}{2} = 136 lines (17 boundary sides + 119 diagonals) of the exact regular 17-gon and scanned their intersections for exact and near-golden sections using geometor.heptadecagon.chords.analyze_projected_chords() and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_chords.svg",
+      "image_alt": "Projected 136 Sides and Chords of the Regular 17-gon",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.323-120416",
+        "tags": [
+          "chords",
+          "golden-ratio",
+          "divine",
+          "cyclotomic"
+        ],
+        "categories": [
+          "research",
+          "divine"
+        ]
+      }
+    },
+    "log/26.323-120936/index": {
+      "id": "log/26.323-120936/index",
+      "docname": "log/26.323-120936/index",
+      "type": "log",
+      "title": "17 – 136 – 100: Chord-Line Intersection Law for Regular n-Gons",
+      "url": "https://geometor.github.io/heptadecagon/log/26.323-120936/",
+      "description": "For the regular 17-gon, 17 vertices generate 136 projected chord lines, and every single line carries 100 distinct intersection points:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "17 – 136 – 100: Chord-Line Intersection Law for Regular n-Gons",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.323-120936",
+        "tags": [
+          "17-136-100",
+          "chords",
+          "polygons",
+          "incidence"
+        ],
+        "categories": [
+          "research",
+          "combinatorics"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/heptadecagon/log/",
+      "description": "Chronological development and research log for geometor.heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_chords.svg",
+      "image_alt": "Projected 136 Sides and Chords of the Regular 17-gon"
+    },
+    "modules/api/src/geometor/heptadecagon/__main__/index": {
+      "id": "modules/api/src/geometor/heptadecagon/__main__/index",
+      "docname": "modules/api/src/geometor/heptadecagon/__main__/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.__main__",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/__main__/",
+      "description": "Package entry point for python -m geometor.heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.__main__"
+    },
+    "modules/api/src/geometor/heptadecagon/algebra/index": {
+      "id": "modules/api/src/geometor/heptadecagon/algebra/index",
+      "docname": "modules/api/src/geometor/heptadecagon/algebra/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.algebra",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/algebra/",
+      "description": "Exact cyclotomic number-field arithmetic and Gaussian radical canonicalization for p = 17.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.algebra"
+    },
+    "modules/api/src/geometor/heptadecagon/app/index": {
+      "id": "modules/api/src/geometor/heptadecagon/app/index",
+      "docname": "modules/api/src/geometor/heptadecagon/app/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.app",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/app/",
+      "description": "Command-line interface for geometor.heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.app"
+    },
+    "modules/api/src/geometor/heptadecagon/carlyle/index": {
+      "id": "modules/api/src/geometor/heptadecagon/carlyle/index",
+      "docname": "modules/api/src/geometor/heptadecagon/carlyle/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.carlyle",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/carlyle/",
+      "description": "Duane W. DeTemple’s (1991) Carlyle-circle construction of the regular heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.carlyle"
+    },
+    "modules/api/src/geometor/heptadecagon/catalog/index": {
+      "id": "modules/api/src/geometor/heptadecagon/catalog/index",
+      "docname": "modules/api/src/geometor/heptadecagon/catalog/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.catalog",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/catalog/",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.catalog"
+    },
+    "modules/api/src/geometor/heptadecagon/chords/index": {
+      "id": "modules/api/src/geometor/heptadecagon/chords/index",
+      "docname": "modules/api/src/geometor/heptadecagon/chords/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.chords",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/chords/",
+      "description": "Projected sides and chords analysis for the regular heptadecagon (17-gon).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.chords"
+    },
+    "modules/api/src/geometor/heptadecagon/index": {
+      "id": "modules/api/src/geometor/heptadecagon/index",
+      "docname": "modules/api/src/geometor/heptadecagon/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/",
+      "description": "Public package interface for geometor.heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon"
+    },
+    "modules/api/src/geometor/heptadecagon/mascheroni/index": {
+      "id": "modules/api/src/geometor/heptadecagon/mascheroni/index",
+      "docname": "modules/api/src/geometor/heptadecagon/mascheroni/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.mascheroni",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/mascheroni/",
+      "description": "Mohr–Mascheroni compass-only construction of the regular heptadecagon (zero straightedge lines).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.mascheroni"
+    },
+    "modules/api/src/geometor/heptadecagon/report/index": {
+      "id": "modules/api/src/geometor/heptadecagon/report/index",
+      "docname": "modules/api/src/geometor/heptadecagon/report/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.report",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/report/",
+      "description": "Rich symbolic comparison report and SVG generators for all three regular heptadecagon models.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.report"
+    },
+    "modules/api/src/geometor/heptadecagon/richmond/index": {
+      "id": "modules/api/src/geometor/heptadecagon/richmond/index",
+      "docname": "modules/api/src/geometor/heptadecagon/richmond/index",
+      "type": "article",
+      "title": "src.geometor.heptadecagon.richmond",
+      "url": "https://geometor.github.io/heptadecagon/modules/api/src/geometor/heptadecagon/richmond/",
+      "description": "Richmond’s (1893) compass-and-straightedge construction of the regular heptadecagon.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "src.geometor.heptadecagon.richmond"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/heptadecagon/modules/",
+      "description": "API summary for geometor.heptadecagon:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/heptadecagon/people/",
+      "description": "Authors and historical mathematicians associated with the compass-and-straightedge construction of the regular heptadecagon (17-gon).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/phi-architect": {
+      "id": "people/phi-architect",
+      "docname": "people/phi-architect",
+      "type": "person",
+      "title": "phi ARCHITECT",
+      "url": "https://geometor.github.io/heptadecagon/people/phi-architect.html",
+      "description": "Founder of GEOMETOR and curator of exact symbolic models for the regular heptadecagon (17-gon).",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "phi ARCHITECT",
+      "facets": {
+        "era": "Contemporary Geometry",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "person-phi-architect",
+        "person-primary-author"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/heptadecagon/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/heptadecagon/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://geometor.github.io/heptadecagon/usage/",
+      "description": "Run the heptadecagon command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-primary-work": "bibliography",
+    "heptadecagon-catalog": "catalog/index",
+    "persons": "people/index",
+    "person-phi-architect": "people/phi-architect",
+    "person-primary-author": "people/phi-architect",
+    "sources": "sources/index"
+  }
+}

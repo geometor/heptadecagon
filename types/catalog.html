@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -55,7 +55,7 @@
           <a href="../catalog/index.html"  >The Regular Heptadecagon (17-gon)</a>
         </li>
         <li>
-          <a href="../persons.html"  >People</a>
+          <a href="../people/index.html"  >People</a>
         </li>
         <li>
           <a href="../bibliography.html"  >Bibliography</a>
@@ -97,22 +97,46 @@
       <h1>Content of type 'catalog'</h1>
       <section class="collection types">
         
-              <article class="excerpt">
-        <div class="content">
-          <section>
-            <h2><a href="../catalog/01_radical_tower.html">The √17 Radical Tower & All 17 Vertices</a></h2>
-              <p>Because <span class="math notranslate nohighlight">\(17 = 2^{2^2} + 1\)</span> is a Fermat prime, <span class="math notranslate nohighlight">\(\varphi(17) = 16 = 2^4\)</span>, so the
-              cyclotomic field <span class="math notranslate nohighlight">\(\mathbb{Q}(\zeta_{17})\)</span> decomposes into a 4-step tower of quadratic
-              extensions:</p>
-          </section>
+        <article class="card excerpt"
+         data-card-id="catalog/01_radical_tower"
+         data-card-type="catalog"
+         data-title="The √17 Radical Tower &amp; All 17 Vertices"
+         data-death-year=""
+         data-year=""
+         data-published-at=""
+         data-languages=""
+         data-era=""
+         data-search="The √17 Radical Tower &amp; All 17 Vertices">
+  <div class="content card-inner">
+    <section class="card-main">
+      <header class="card-header">
+        <div class="card-header-text">
+          <h2 class="card-title"><a href="../catalog/01_radical_tower.html">The √17 Radical Tower & All 17 Vertices</a></h2>
         </div>
-      </article>
+      </header>
+      <div class="card-body collection-directory-excerpt">
+        <p>Because <span class="math notranslate nohighlight">\(17 = 2^{2^2} + 1\)</span> is a Fermat prime, <span class="math notranslate nohighlight">\(\varphi(17) = 16 = 2^4\)</span>, so the
+cyclotomic field <span class="math notranslate nohighlight">\(\mathbb{Q}(\zeta_{17})\)</span> decomposes into a 4-step tower of quadratic
+extensions:</p>
+      </div>
+    </section>
+  </div>
+</article>
         
-              <article class="excerpt">
-        <div class="content">
-          <figure class="excerpt-svg">
-            <a href="../catalog/02_richmond.html" aria-label="H. W. Richmond (1893) Regular Heptadecagon Construction">
-              <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_richmond" data-svg-scope="s-d9273fc7">
+        <article class="card excerpt"
+         data-card-id="catalog/02_richmond"
+         data-card-type="catalog"
+         data-title="Method 1: H. W. Richmond (1893) Angle Quartering"
+         data-death-year=""
+         data-year=""
+         data-published-at=""
+         data-languages=""
+         data-era=""
+         data-search="Method 1: H. W. Richmond (1893) Angle Quartering">
+  <div class="content card-inner">
+    <figure class="card-media excerpt-svg">
+      <a href="../catalog/02_richmond.html" aria-label="H. W. Richmond (1893) Regular Heptadecagon Construction">
+        <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_richmond" data-svg-scope="s-d9273fc7">
   <style>
     svg[data-svg-scope="s-d9273fc7"] .guide-circle { stroke: #334155; stroke-width: 0.9; stroke-dasharray: 4 4; fill: none; opacity: 0.55 }
     svg[data-svg-scope="s-d9273fc7"] .richmond-circle { stroke: #38bdf8; stroke-width: 1.4; stroke-dasharray: 6 3; fill: none; opacity: 0.85 }
@@ -232,24 +256,39 @@
 <circle cx="835.69" cy="630.05" r="4.2" class="pt-vertex"/>
 <text x="854.22" y="645.10" class="lbl-v">V16</text>
 </svg>
-            </a>
-          </figure>
-          <section>
-            <h2><a href="../catalog/02_richmond.html">Method 1: H. W. Richmond (1893) Angle Quartering</a></h2>
-              <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_richmond_heptadecagon()</span></code>
-              (<code class="docutils literal notranslate"><span class="pre">12</span></code> lines, <code class="docutils literal notranslate"><span class="pre">37</span></code> circles, <code class="docutils literal notranslate"><span class="pre">61</span></code> points). By placing <span class="math notranslate nohighlight">\(B\)</span> at <span class="math notranslate nohighlight">\((0, \tfrac{1}{4})\)</span>
-              so that <span class="math notranslate nohighlight">\(\tan\angle OBV_0 = 4\)</span>, quartering <span class="math notranslate nohighlight">\(\angle OBV_0\)</span> folds Gauss’s period
-              algebra into two angle bisections and a <span class="math notranslate nohighlight">\(45^\circ\)</span> ray, landing directly on the
-              <strong>Quadratic Non-Residue</strong> vertices <span class="math notranslate nohighlight">\(V_3\)</span> and <span class="math notranslate nohighlight">\(V_5\)</span>.</p>
-          </section>
+      </a>
+    </figure>
+    <section class="card-main">
+      <header class="card-header">
+        <div class="card-header-text">
+          <h2 class="card-title"><a href="../catalog/02_richmond.html">Method 1: H. W. Richmond (1893) Angle Quartering</a></h2>
         </div>
-      </article>
+      </header>
+      <div class="card-body collection-directory-excerpt">
+        <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_richmond_heptadecagon()</span></code>
+(<code class="docutils literal notranslate"><span class="pre">12</span></code> lines, <code class="docutils literal notranslate"><span class="pre">37</span></code> circles, <code class="docutils literal notranslate"><span class="pre">61</span></code> points). By placing <span class="math notranslate nohighlight">\(B\)</span> at <span class="math notranslate nohighlight">\((0, \tfrac{1}{4})\)</span>
+so that <span class="math notranslate nohighlight">\(\tan\angle OBV_0 = 4\)</span>, quartering <span class="math notranslate nohighlight">\(\angle OBV_0\)</span> folds Gauss’s period
+algebra into two angle bisections and a <span class="math notranslate nohighlight">\(45^\circ\)</span> ray, landing directly on the
+<strong>Quadratic Non-Residue</strong> vertices <span class="math notranslate nohighlight">\(V_3\)</span> and <span class="math notranslate nohighlight">\(V_5\)</span>.</p>
+      </div>
+    </section>
+  </div>
+</article>
         
-              <article class="excerpt">
-        <div class="content">
-          <figure class="excerpt-svg">
-            <a href="../catalog/03_carlyle.html" aria-label="Duane W. DeTemple (1991) 4-Carlyle-Circle Heptadecagon Construction">
-              <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_carlyle" data-svg-scope="s-4c439213">
+        <article class="card excerpt"
+         data-card-id="catalog/03_carlyle"
+         data-card-type="catalog"
+         data-title="Method 2: Duane W. DeTemple (1991) — Carlyle Circles"
+         data-death-year=""
+         data-year=""
+         data-published-at=""
+         data-languages=""
+         data-era=""
+         data-search="Method 2: Duane W. DeTemple (1991) — Carlyle Circles">
+  <div class="content card-inner">
+    <figure class="card-media excerpt-svg">
+      <a href="../catalog/03_carlyle.html" aria-label="Duane W. DeTemple (1991) 4-Carlyle-Circle Heptadecagon Construction">
+        <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_carlyle" data-svg-scope="s-4c439213">
   <style>
     svg[data-svg-scope="s-4c439213"] .guide-circle { stroke: #334155; stroke-width: 0.9; stroke-dasharray: 3 4; fill: none; opacity: 0.5 }
     svg[data-svg-scope="s-4c439213"] .carlyle-line { stroke: #fb7185; stroke-width: 1.25; stroke-dasharray: 5 3; opacity: 0.82 }
@@ -345,24 +384,39 @@
 <circle cx="728.18" cy="583.22" r="4.8" class="pt-vertex"/>
 <text x="740.40" y="595.44" class="lbl-v">V16</text>
 </svg>
-            </a>
-          </figure>
-          <section>
-            <h2><a href="../catalog/03_carlyle.html">Method 2: Duane W. DeTemple (1991) — Carlyle Circles</a></h2>
-              <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_carlyle_heptadecagon()</span></code>
-              (<code class="docutils literal notranslate"><span class="pre">8</span></code> lines, <code class="docutils literal notranslate"><span class="pre">31</span></code> circles, <code class="docutils literal notranslate"><span class="pre">48</span></code> points). A <strong>Carlyle circle</strong> for
-              <span class="math notranslate nohighlight">\(x^2 - sx + p = 0\)</span> is the circle on diameter from <span class="math notranslate nohighlight">\((0, 1)\)</span> to <span class="math notranslate nohighlight">\((s, p)\)</span>—centered
-              at <span class="math notranslate nohighlight">\(\left(\tfrac{s}{2},\, \tfrac{1+p}{2}\right)\)</span> through <span class="math notranslate nohighlight">\(A(0, 1)\)</span>—whose
-              <span class="math notranslate nohighlight">\(x\)</span>-intercepts are the exact roots of the quadratic.</p>
-          </section>
+      </a>
+    </figure>
+    <section class="card-main">
+      <header class="card-header">
+        <div class="card-header-text">
+          <h2 class="card-title"><a href="../catalog/03_carlyle.html">Method 2: Duane W. DeTemple (1991) — Carlyle Circles</a></h2>
         </div>
-      </article>
+      </header>
+      <div class="card-body collection-directory-excerpt">
+        <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_carlyle_heptadecagon()</span></code>
+(<code class="docutils literal notranslate"><span class="pre">8</span></code> lines, <code class="docutils literal notranslate"><span class="pre">31</span></code> circles, <code class="docutils literal notranslate"><span class="pre">48</span></code> points). A <strong>Carlyle circle</strong> for
+<span class="math notranslate nohighlight">\(x^2 - sx + p = 0\)</span> is the circle on diameter from <span class="math notranslate nohighlight">\((0, 1)\)</span> to <span class="math notranslate nohighlight">\((s, p)\)</span>—centered
+at <span class="math notranslate nohighlight">\(\left(\tfrac{s}{2},\, \tfrac{1+p}{2}\right)\)</span> through <span class="math notranslate nohighlight">\(A(0, 1)\)</span>—whose
+<span class="math notranslate nohighlight">\(x\)</span>-intercepts are the exact roots of the quadratic.</p>
+      </div>
+    </section>
+  </div>
+</article>
         
-              <article class="excerpt">
-        <div class="content">
-          <figure class="excerpt-svg">
-            <a href="../catalog/04_mascheroni.html" aria-label="Mohr–Mascheroni Pure-Compass Regular Heptadecagon Construction">
-              <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_mascheroni" data-svg-scope="s-eb0d1d3a">
+        <article class="card excerpt"
+         data-card-id="catalog/04_mascheroni"
+         data-card-type="catalog"
+         data-title="Method 3: Mohr–Mascheroni Pure Compass (0 Lines)"
+         data-death-year=""
+         data-year=""
+         data-published-at=""
+         data-languages=""
+         data-era=""
+         data-search="Method 3: Mohr–Mascheroni Pure Compass (0 Lines)">
+  <div class="content card-inner">
+    <figure class="card-media excerpt-svg">
+      <a href="../catalog/04_mascheroni.html" aria-label="Mohr–Mascheroni Pure-Compass Regular Heptadecagon Construction">
+        <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_mascheroni" data-svg-scope="s-eb0d1d3a">
   <style>
     svg[data-svg-scope="s-eb0d1d3a"] .panel-bg { fill: #121620; stroke: #334155; stroke-width: 1.2 }
     svg[data-svg-scope="s-eb0d1d3a"] .panel-hdr { fill: #cbd5e1; font-family: monospace; font-size: 12px; font-weight: bold }
@@ -568,23 +622,38 @@
 <text x="621.83" y="780.68" class="lbl-v">V16</text>
 </g>
 </svg>
-            </a>
-          </figure>
-          <section>
-            <h2><a href="../catalog/04_mascheroni.html">Method 3: Mohr–Mascheroni Pure Compass (0 Lines)</a></h2>
-              <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_mascheroni_heptadecagon()</span></code>
-              (<strong>``0`` lines</strong>, <code class="docutils literal notranslate"><span class="pre">83</span></code> collapsible circles, <code class="docutils literal notranslate"><span class="pre">73</span></code> points). Every single point is constructed
-              strictly via <code class="docutils literal notranslate"><span class="pre">model.construct_circle(center_pt,</span> <span class="pre">radius_pt)</span></code> starting from <span class="math notranslate nohighlight">\(O(0, 0)\)</span> and
-              <span class="math notranslate nohighlight">\(V_0(1, 0)\)</span>.</p>
-          </section>
+      </a>
+    </figure>
+    <section class="card-main">
+      <header class="card-header">
+        <div class="card-header-text">
+          <h2 class="card-title"><a href="../catalog/04_mascheroni.html">Method 3: Mohr–Mascheroni Pure Compass (0 Lines)</a></h2>
         </div>
-      </article>
+      </header>
+      <div class="card-body collection-directory-excerpt">
+        <p>Implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.construct_mascheroni_heptadecagon()</span></code>
+(<strong>``0`` lines</strong>, <code class="docutils literal notranslate"><span class="pre">83</span></code> collapsible circles, <code class="docutils literal notranslate"><span class="pre">73</span></code> points). Every single point is constructed
+strictly via <code class="docutils literal notranslate"><span class="pre">model.construct_circle(center_pt,</span> <span class="pre">radius_pt)</span></code> starting from <span class="math notranslate nohighlight">\(O(0, 0)\)</span> and
+<span class="math notranslate nohighlight">\(V_0(1, 0)\)</span>.</p>
+      </div>
+    </section>
+  </div>
+</article>
         
-              <article class="excerpt">
-        <div class="content">
-          <figure class="excerpt-svg">
-            <a href="../catalog/05_chord_projections.html" aria-label="Projected 136 Sides and Chords of the Regular 17-gon">
-              <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_chords" data-svg-scope="s-95574bab">
+        <article class="card excerpt"
+         data-card-id="catalog/05_chord_projections"
+         data-card-type="catalog"
+         data-title="Projected Chords &amp; Golden Section Scan"
+         data-death-year=""
+         data-year=""
+         data-published-at=""
+         data-languages=""
+         data-era=""
+         data-search="Projected Chords &amp; Golden Section Scan">
+  <div class="content card-inner">
+    <figure class="card-media excerpt-svg">
+      <a href="../catalog/05_chord_projections.html" aria-label="Projected 136 Sides and Chords of the Regular 17-gon">
+        <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" data-graphic-id="heptadecagon_chords" data-svg-scope="s-95574bab">
   <style>
     svg[data-svg-scope="s-95574bab"] .title { fill: #f8fafc; font-family: monospace; font-size: 18px; font-weight: bold; letter-spacing: 3px }
     svg[data-svg-scope="s-95574bab"] .subtitle { fill: #94a3b8; font-family: monospace; font-size: 12px }
@@ -784,16 +853,22 @@
 <circle cx="499.89" cy="426.16" r="4.6" class="hit-int"/>
 <circle cx="538.80" cy="256.12" r="4.6" class="hit-ext"/>
 </svg>
-            </a>
-          </figure>
-          <section>
-            <h2><a href="../catalog/05_chord_projections.html">Projected Chords & Golden Section Scan</a></h2>
-              <p>Projecting all <span class="math notranslate nohighlight">\(\binom{17}{2} = 136\)</span> lines through pairs of vertices <span class="math notranslate nohighlight">\((V_i, V_j)\)</span>
-              (<strong>17</strong> boundary sides and <strong>119</strong> diagonals) produces a dense concentric star lattice
-              implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.chords.analyze_projected_chords()</span></code>.</p>
-          </section>
+      </a>
+    </figure>
+    <section class="card-main">
+      <header class="card-header">
+        <div class="card-header-text">
+          <h2 class="card-title"><a href="../catalog/05_chord_projections.html">Projected Chords & Golden Section Scan</a></h2>
         </div>
-      </article>
+      </header>
+      <div class="card-body collection-directory-excerpt">
+        <p>Projecting all <span class="math notranslate nohighlight">\(\binom{17}{2} = 136\)</span> lines through pairs of vertices <span class="math notranslate nohighlight">\((V_i, V_j)\)</span>
+(<strong>17</strong> boundary sides and <strong>119</strong> diagonals) produces a dense concentric star lattice
+implemented in <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.heptadecagon.chords.analyze_projected_chords()</span></code>.</p>
+      </div>
+    </section>
+  </div>
+</article>
         
       </section>
     </div>
@@ -859,6 +934,7 @@
         <li><a href="book.html">book</a></li>
         <li><a href="#" class="is-active" aria-current="page" aria-selected="true">catalog</a></li>
         <li><a href="log.html">log</a></li>
+        <li><a href="person.html">person</a></li>
       </ul>
     </aside>
   </div>
@@ -886,9 +962,10 @@
   <script src="../_static/documentation_options.js?v=01f34227"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/js/search_highlight.js"></script>
