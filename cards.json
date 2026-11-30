@@ -78,11 +78,13 @@
       "type": "catalog",
       "title": "Method 3: Mohr–Mascheroni Pure Compass (0 Lines)",
       "url": "https://geometor.github.io/heptadecagon/catalog/04_mascheroni.html",
-      "description": "Implemented in geometor.heptadecagon.construct_mascheroni_heptadecagon() (0 lines, 83 collapsible circles, 73 points). Every single point is constructed strictly via model.construct_circle(center_pt, radius_pt) starting from O(0, 0) and…",
-      "description_source": "fallback",
+      "kicker": "Carlyle Circles & Pure-Compass Geometry · Zero Straight Lines",
+      "hero_kicker": "Carlyle Circles & Pure-Compass Geometry · Zero Straight Lines",
+      "description": "Compare Duane DeTemple’s four Carlyle circles solving Gauss’s period quadratics on the x-axis against a strictly collapsible pure-compass construction (0 lines, 83 circles) built from Napoleon’s…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
       "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_mascheroni.svg",
-      "image_alt": "Mohr–Mascheroni Pure-Compass Regular Heptadecagon Construction"
+      "image_alt": "Method 3: Mohr–Mascheroni Pure Compass (0 Lines)"
     },
     "catalog/05_chord_projections": {
       "id": "catalog/05_chord_projections",
@@ -103,11 +105,13 @@
       "title": "The Regular Heptadecagon (17-gon)",
       "url": "https://geometor.github.io/heptadecagon/catalog/",
       "subtitle": "Three Exact Symbolic Constructions & Gauss’s √17 Radical Tower",
-      "description": "Starting solely from the two given points O(0, 0) and V_0(1, 0), this catalog synthesizes three completely distinct exact symbolic constructions in geometor.model:",
-      "description_source": "fallback",
+      "kicker": "Illustrated Book Codex · 5 Chapters · Exact SymPy Coordinates",
+      "hero_kicker": "Illustrated Book Codex · 5 Chapters · Exact SymPy Coordinates",
+      "description": "Walk step by step through Gauss’s 4-level sqrt{17} radical tower, Richmond’s angle-quartering construction (12 lines, 37 circles), exact vertex tables for all 17 points.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
       "image": "https://geometor.github.io/heptadecagon/_static/heptadecagon_richmond.svg",
-      "image_alt": "H. W. Richmond (1893) Regular Heptadecagon Construction",
+      "image_alt": "The Regular Heptadecagon (17-gon)",
       "facets": {
         "author": "phiarchitect",
         "year": "2026",

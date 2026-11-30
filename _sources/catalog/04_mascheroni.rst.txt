@@ -2,6 +2,9 @@
 :order: 4
 :nav_title: 4. Mohr–Mascheroni Pure Compass (0 Lines)
 :layout: book
+:kicker: Carlyle Circles & Pure-Compass Geometry · Zero Straight Lines
+:description: Compare Duane DeTemple's four Carlyle circles solving Gauss's period quadratics on the x-axis against a strictly collapsible pure-compass construction (0 lines, 83 circles) built from Napoleon's…
+:card_image: _static/heptadecagon_mascheroni.svg
 
 =================================================
 Method 3: Mohr–Mascheroni Pure Compass (0 Lines)

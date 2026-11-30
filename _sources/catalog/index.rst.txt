@@ -8,6 +8,9 @@
 :book_subtitle: Three Exact Symbolic Constructions & Gauss's √17 Radical Tower
 :author: phiarchitect
 :year: 2026
+:kicker: Illustrated Book Codex · 5 Chapters · Exact SymPy Coordinates
+:description: Walk step by step through Gauss's 4-level \sqrt{17} radical tower, Richmond's angle-quartering construction (12 lines, 37 circles), exact vertex tables for all 17 points.
+:card_image: _static/heptadecagon_richmond.svg
 
 .. _heptadecagon-catalog:
 
