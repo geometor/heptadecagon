@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Persons <persons>` — Historical profiles of Carl Friedrich Gauss, H. W. Richmond, Duane W. DeTemple, and Lorenzo Mascheroni
-      * :doc:`Bibliography <bibliography>` — *Disquisitiones Arithmeticae*, journal papers, and primary treatises
+      * :doc:`Bibliography </bibliography/index>` — *Disquisitiones Arithmeticae*, journal papers, and primary treatises
       * :doc:`Glossary <glossary>` & :doc:`Sources <sources/index>` — Cyclotomic periods, Carlyle circles, and archival sources
 
    .. container:: home-col
