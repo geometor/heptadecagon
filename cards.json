@@ -485,7 +485,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/heptadecagon/sources/",
       "kicker": "GEOMETOR • heptadecagon",
-      "description_source": "empty",
+      "description": "This codex organizes The Regular Heptadecagon (17-gon) into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/heptadecagon/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
