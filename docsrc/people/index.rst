@@ -1,5 +1,5 @@
 :navigation: header
-:order: 5
+:order: 10
 :nav_title: People
 :description: Authors and historical mathematicians associated with the compass-and-straightedge construction of the regular heptadecagon (17-gon).
 

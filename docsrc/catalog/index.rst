@@ -11,6 +11,8 @@
 :kicker: Illustrated Book Codex · 5 Chapters · Exact SymPy Coordinates
 :description: Walk step by step through Gauss's 4-level \sqrt{17} radical tower, Richmond's angle-quartering construction (12 lines, 37 circles), exact vertex tables for all 17 points.
 :card_image: _static/heptadecagon_richmond.svg
+:excerpt: Three exact symbolic straightedge-and-compass constructions of the regular 17-gon—Gauss, Richmond, and Carlyle—certified in Q(zeta_17) algebra.
+:media_style: vector
 
 .. _heptadecagon-catalog:
 
